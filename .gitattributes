@@ -1,0 +1,4 @@
+*.xlsx filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+Injury_Reports.xlsx filter=lfs diff=lfs merge=lfs -text
+injuries.csv filter=lfs diff=lfs merge=lfs -text
